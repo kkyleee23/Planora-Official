@@ -54,4 +54,6 @@ This repo is the deployment site only. Push to `main` and the host picks it up. 
 
 ## License
 
-All rights reserved, 2026 Planora.
+© 2026 Juniz Kyle Sarmiento. All rights reserved.
+
+Published for portfolio and review only — not for reuse, redistribution, modification, or deployment without written permission. See [LICENSE](LICENSE).
