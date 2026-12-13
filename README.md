@@ -41,15 +41,15 @@ Then visit `http://localhost:8000`.
 - **The web app itself** — everything in `app/`
 - **Screenshots** — drop new ones into `screenshots/` and update the `<img>` tags in the gallery section
 
-The site uses Inter from Google Fonts and an inline SVG logo. Brand color is `#FF8A3D`.
+The site uses Plus Jakarta Sans from Google Fonts and an inline SVG logo. Brand color is `#FF8A3D`.
 
 ## Deployment
 
-This repo is the deployment site only. Push to `main` and the host picks it up. The current latest release linked from the page is v2.0.0.
+This repo is the deployment site only. Push to `main` and the host picks it up. The APK is attached to the latest GitHub release, and the page links to it.
 
 ## Links
 
-- Download (APK): https://www.mediafire.com/file/4wqi8gc6lfyg7oq/planora_major-update_v3.0.0.apk/file
+- Download (APK): https://github.com/kkyleee23/Planora-Official/releases/download/v3.1.0/planora_v3.1.0.apk
 - Web app: `app/index.html`
 
 ## License

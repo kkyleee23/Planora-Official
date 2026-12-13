@@ -161,7 +161,7 @@ Key source files:
 
 | | |
 |--|--|
-| App version | 3.0.0 (versionCode 7) |
+| App version | 3.1.0 (versionCode 8) |
 | Min Android version | 7.0 Nougat (API 24) |
 | Target/Compile SDK | 35 (Android 15) |
 | AGP | 8.13.2 |
@@ -175,6 +175,6 @@ Key source files:
 
 ## Notes
 
-- No external API keys or internet connection required — everything runs offline
+- No external API keys or internet connection required. Nora AI is optional and off by default
 - The web version shows similarity with our Android app's core features but stores data in the browser's localStorage
 - If you get a "Failed to find target" error, make sure you have SDK 35 installed via SDK Manager
